@@ -1,0 +1,115 @@
+:root {
+    --destaque: #6c5ce7;
+    --destaque-escuro: #5546c9;
+    --fundo: #f5f6fa;
+    --texto: #2d3436;
+    --cinza: #636e72;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+}
+
+header {
+    background-color: var(--destaque);
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.botao-link {
+    background-color: white;
+    color: var(--destaque);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.botao-link:hover {
+    background-color: #ecebff;
+}
+
+main {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+#listaMusicas {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.musica {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 6px solid var(--destaque);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.musica h2 {
+    margin: 0 0 6px 0;
+    font-size: 22px;
+}
+
+.artista {
+    margin: 0 0 4px 0;
+    font-weight: bold;
+    color: var(--destaque);
+}
+
+.detalhes {
+    margin: 0 0 14px 0;
+    color: var(--cinza);
+    font-size: 14px;
+}
+
+.acoes {
+    display: flex;
+    gap: 10px;
+}
+
+.editar {
+    background-color: var(--destaque);
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+.editar:hover {
+    background-color: var(--destaque-escuro);
+}
+
+.apagar {
+    background-color: transparent;
+    color: #d63031;
+    border: 1px solid #d63031;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.apagar:hover {
+    background-color: #d63031;
+    color: white;
+}

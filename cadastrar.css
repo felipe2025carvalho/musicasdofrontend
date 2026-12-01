@@ -1,0 +1,82 @@
+:root {
+    --destaque: #6c5ce7;
+    --destaque-escuro: #5546c9;
+    --fundo: #f5f6fa;
+    --texto: #2d3436;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+}
+
+main {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    border-top: 6px solid var(--destaque);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.voltar {
+    color: var(--destaque);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.voltar:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    margin: 16px 0 24px 0;
+    font-size: 26px;
+}
+
+.campos {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input {
+    margin-bottom: 18px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #b2bec3;
+    border-radius: 6px;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--destaque);
+    box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.2);
+}
+
+button {
+    background-color: var(--destaque);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--destaque-escuro);
+}
